@@ -34,6 +34,7 @@
 | [0485-max-consecutive-ones](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0682-baseball-game) |
 | [0912-sort-an-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0922-sort-array-by-parity-ii) |
@@ -83,6 +84,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0645-set-mismatch) |
 | [1122-relative-sort-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -166,6 +168,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0976-largest-perimeter-triangle) |
@@ -283,6 +286,7 @@
 | [0268-missing-number](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0645-set-mismatch) |
 ## Simulation
 |  |
 | ------- |
