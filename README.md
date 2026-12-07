@@ -134,6 +134,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Two Pointers
 |  |
 | ------- |
@@ -232,6 +233,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## String Matching
 |  |
 | ------- |
