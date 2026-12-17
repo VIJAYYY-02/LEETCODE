@@ -92,6 +92,7 @@
 | [1122-relative-sort-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2295-replace-elements-in-an-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
@@ -234,6 +235,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
@@ -287,6 +289,7 @@
 | [0912-sort-an-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/1122-relative-sort-array) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/VIJAY-0780/https-github.com-VIJAY-0780-LEETCODE/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
 |  |
